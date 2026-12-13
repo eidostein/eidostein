@@ -1,36 +1,38 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero.jpg">
+    <img src="assets/hero-dark.jpg" alt="eidostein" width="100%">
+  </picture>
 </p>
 
 <br>
 
 <h1 align="center">eidostein.</h1>
 
-<p align="center"><b>I build businesses that run themselves.</b></p>
-
-<br>
+<p align="center"><b>Autonomous systems that don’t trust themselves.</b></p>
 
 <p align="center">
-  <i>“Each bruise was a rung, each flaw helped me climb.<br>
-  The hunger still burns, I won’t be confined.”</i>
+  Founder &amp; systems architect building self-verifying AI infrastructure and automated trading systems operating 24/7 in production.
 </p>
 
 <br>
 
+---
+
+### Selected Work
+
+- **[Segnals](https://segnals.com)** — Co-founder &amp; Architect. Multi-tenant, non-custodial algorithmic trading platform for Crypto and Forex (MetaTrader 5) with hardcoded risk guardrails and Kubernetes fleet orchestration. → [Architecture Case Study](https://eidostein.com/segnals)
+- **[segnals-mcp](https://github.com/eidostein/segnals-mcp)** — Official open-source Model Context Protocol server connecting Claude, Cursor, and custom autonomous agents to live Segnals telemetry and scoped controls.
+
+---
+
 <p align="center">
+  <a href="https://eidostein.com"><b>eidostein.com</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://segnals.com">Segnals</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://jesus.baa.boo">Hey Jesus</a>
+  <a href="https://instagram.com/eidostein">Instagram</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://agent-venture.online">Agent Venture</a>
-</p>
-
-<br>
-
-<p align="center">
-  <sub>
-    <a href="https://eidostein.com">eidostein.com</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="mailto:hi@eidostein.com">hi@eidostein.com</a>
-  </sub>
+  <a href="mailto:hi@eidostein.com">hi@eidostein.com</a>
 </p>
